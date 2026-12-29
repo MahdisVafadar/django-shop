@@ -1,0 +1,72 @@
+<!-- Navigation-->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container px-4 px-lg-5">
+
+        <a class="navbar-brand" href="{% url 'home' %}"><h2>Modelyer</h2></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4  mt-3">
+
+                <li class="nav-item"><a class="nav-link" href="{% url 'about' %}">درباره ما</a></li>
+
+                <li class="nav-item">
+                    <form method="POST" action="{% url 'search' %}">
+                        {% csrf_token %}
+                        <div class="input-group mb-3">
+                            <div class="input-group-prepend">
+                              <button class="btn btn-outline-secondary" type="submit">جست‌وجو</button>
+                            </div>
+                            <input dir="rtl" type="text" class="form-control" placeholder="جست‌وجو در محصولات" name="searched" aria-label="" aria-describedby="basic-addon1">
+                        </div>
+                    </form>
+                </li>
+
+
+                
+                {% if user.is_authenticated %}
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" id="userNavbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">کاربر</a>
+                        <ul class="dropdown-menu" aria-labelledby="userNavbarDropdown">
+                            <li><a class="dropdown-item" href="{% url 'update_user' %}">حساب کاربری</a></li>
+                            <li><a class="dropdown-item" href="{% url 'update_info' %}">اطلاعات کابری</a></li>
+
+                            {% if user.is_superuser %}
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><a class="dropdown-item" href="{% url 'shipped_dash' %}">سفارشات ارسال شده</a></li>
+                                <li><a class="dropdown-item" href="{% url 'not_shipped_dash'  %}">سفارشات ارسال نشده</a></li>
+                            {% endif %}
+                            <li><hr class="dropdown-divider" /></li>
+                            <li><a class="dropdown-item" href="{% url 'logout' %}">خروج از حساب کاربری</a></li>
+                        </ul>
+                    </li>
+                    
+                {% else %}
+                    <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">ورود به حساب کاربری</a></li>
+                {% endif %}
+                
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">دسته بندی‌ها</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="{% url 'category_summary' %}">تمام محصولات</a></li>
+                        <li><hr class="dropdown-divider" /></li>
+
+                        {% for category in categories %}
+                            <li><a class="dropdown-item" href="{% url 'category' category %}">{{ category.name }}</a></li>
+                        {% endfor %}
+
+                    </ul>
+                </li>
+            </ul>
+            <form class="d-flex">
+                <a href="{% url 'cart_summary' %}" class="btn btn-outline-dark">
+                    <i class="bi-cart-fill me-1"></i>
+                    خرید
+                    <span class="badge bg-dark text-white ms-2 rounded-pill" id="cart_quantity">{{ cart|length }}</span>
+                </a>
+            </form>
+        </div>
+    </div>
+</nav>

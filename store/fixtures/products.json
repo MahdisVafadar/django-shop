@@ -1,0 +1,186 @@
+[
+  {
+    "model": "store.category",
+    "pk": 5,
+    "fields": {
+      "name": "دوره آموزشی"
+    }
+  },
+  {
+    "model": "store.category",
+    "pk": 6,
+    "fields": {
+      "name": "پک الگو"
+    }
+  },
+  {
+    "model": "store.category",
+    "pk": 7,
+    "fields": {
+      "name": "لباس کلاسیک"
+    }
+  },
+  {
+    "model": "store.category",
+    "pk": 8,
+    "fields": {
+      "name": "لباس فانتزی"
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 1,
+    "fields": {
+      "name": "دوره مانتودوز+ شلوار",
+      "price": 7399000,
+      "description": "⚜️ آموزش حرفه ای به روز ترین کت ها و شومیزها ⚜️  🎀 دوره جذاب مانتو دوز 🎀  ✨ به همراه پشتیبانی تخصصی ۹۰ روزه 👩🏻‍💻  ✨ ۲۲ طرح خاص و دلنشین 🥰  ✨ همراه با اساس الگو و ایرادات اندامی 🪡  ✨ مناسب برای افراد مبتدی و حرفه ای ♾  ✨ به همراه آپدیت 🔝  این",
+      "image": "uploads/product/8.jpg",
+      "is_sale": false,
+      "sale_price": 0,
+      "category": 5
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 2,
+    "fields": {
+      "name": "یراهن و شنل کد لیانا",
+      "price": 1650000,
+      "description": "پرمهرتون⚜️  یه کار لوکس و شیک مناسب مهمانی و مجالس خاص شما😍 _ 🔱این کار از پارچه تا دیتیل پیراهن وشنل جز کارهایvipولوکس ماست و اگر دوست دارید یک استایل خیلی شیک و کلاسیک داشته باشید بهترین گزینه برای شماست🔱 پارچه با کیفیت و گرم و مناسب پاییز و زمس",
+      "image": "uploads/product/12.jpg",
+      "is_sale": true,
+      "sale_price": 1450000,
+      "category": 7
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 3,
+    "fields": {
+      "name": "بهاری کد آلیس",
+      "price": 998000,
+      "description": "🔷شومیز ترکیب دانتل کتان و لینن نخ پنبه است و دو جیب کاربردی داره",
+      "image": "uploads/product/16.jpg",
+      "is_sale": false,
+      "sale_price": 0,
+      "category": 8
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 4,
+    "fields": {
+      "name": "الگوی آماده دکلته عروس",
+      "price": 890000,
+      "description": "از گذشته های دور انسان به این نتیجه رسید اگر بخواهد چیزی را خلق کند که تمام ویژگی های زیبایی کیفیت و ماندگاری را داشته باشد ، باید از طبیعت الهام گرفت .  هماهنطور که پرواز را از پرنده آموخت .  و برای پوشش و آراستگی در ابتدا از پوشش حیوانات برای زینت",
+      "image": "uploads/product/5.jpg",
+      "is_sale": false,
+      "sale_price": 0,
+      "category": 6
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 5,
+    "fields": {
+      "name": "دوره آموزش شلوار + شلوار طرح همزاد و پریزاد",
+      "price": 3755000,
+      "description": "مینی دوره آموزش شلوار + آپدیت فوق العاده  دوره به همراه پشتیبانی 90 روزه",
+      "image": "uploads/product/9.jpg",
+      "is_sale": true,
+      "sale_price": 2830000,
+      "category": 5
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 6,
+    "fields": {
+      "name": "کد خاتون",
+      "price": 1980000,
+      "description": "ه مانتو پیراهنی کلاسیک خاص که پارچه اش اصلا چروک نمیشه وهمه جا پوشه و پارچه اش ریزش دار و خیلی لطیفه😍 پترن راه راه هم که این روزا ترند ترین",
+      "image": "uploads/product/13.jpg",
+      "is_sale": true,
+      "sale_price": 1000000,
+      "category": 7
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 7,
+    "fields": {
+      "name": "پک کامل آستین کتی دو تیکه",
+      "price": 675000,
+      "description": "الگویی دقیق  مناسب افراد بومی ایران  با بهره گیری از تکنولوژی روز دنیا  ارسال رایگان به سراسر کشور",
+      "image": "uploads/product/2.jpg",
+      "is_sale": false,
+      "sale_price": 0,
+      "category": 6
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 8,
+    "fields": {
+      "name": "آنیل کت،جلیقه،دامن، شومیز",
+      "price": 3897000,
+      "description": "قد دامن بلنده کاملا پوشیده است که نیاز نباشع جوراب شلواری بپوشید که گرم باشه و برلی دخترای قد بلندمون، بلندتر هم قابل سفارشه😊",
+      "image": "uploads/product/15.jpg",
+      "is_sale": true,
+      "sale_price": 3000000,
+      "category": 8
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 9,
+    "fields": {
+      "name": "دوره پارچه‌ سازی‌‌ و گلسازی",
+      "price": 990000,
+      "description": "آموزش 30 مدل متفاوت گل پارچه ای و نحوه دوخت آن ها روی لباس",
+      "image": "uploads/product/10.jpg",
+      "is_sale": false,
+      "sale_price": 0,
+      "category": 5
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 10,
+    "fields": {
+      "name": "دوره جامع شب و عروس پالادیوم",
+      "price": 14599000,
+      "description": "این دوره در قالب 2 ترم تعریف شده است که به منظور متمایز و VIP شدن, بخشی تحت عنوان میان دوره به صورت اشتراکی آماده شده است.  از آن‌جایی که لباس نقش مهمی در جامعه و فرهنگ یک کشور دارد محتوای این بخش مربوط به استایل‌های خلاقانه و به‌روز مجلسی مطابق با ف",
+      "image": "uploads/product/11.jpg",
+      "is_sale": true,
+      "sale_price": 8830000,
+      "category": 5
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 11,
+    "fields": {
+      "name": "کد آدرینا",
+      "price": 5600000,
+      "description": "جلیقه با دکمه به شلوار واید جذابش وصل میشه و هم به صورت اورال هست هم جلیقه شلوار پارچه این استایل کلاسیک از بهترین و با کیفیت ترین فاستونی استفاده شده که چندین سال هم میتونین بپوشید مثل روز اول نو باشه 👌🏻✨",
+      "image": "uploads/product/14.jpg",
+      "is_sale": true,
+      "sale_price": 4500000,
+      "category": 7
+    }
+  },
+  {
+    "model": "store.product",
+    "pk": 12,
+    "fields": {
+      "name": "پکیج طلایی الگو های آماده",
+      "price": 2875000,
+      "description": "گروه آلامد طی یک سال موفق شد با استفاده از تکنولوژی روز دنیا در زمینه 3D لیزریو ترکیب 132 نمونه از مدل های خانم با آناتومی متفاوت الگویی #جامع ، زیبا و متناسب با اندام بومی ایران تولید کند .",
+      "image": "uploads/product/1.jpg",
+      "is_sale": false,
+      "sale_price": 0,
+      "category": 6
+    }
+  }
+]

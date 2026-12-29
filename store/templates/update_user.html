@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <div class="row">
+        <center>
+            <div class="col-8">
+                <br><br>
+                <form action="{% url 'update_user' %}" method="POST" style="text-align: left;">
+                    {% csrf_token %}
+                    {{ user_form.as_p }}
+                    <br><br>
+                    <button type="submit" class="btn btn-secondary">آپدیت پروفایل</button>
+                </form><br>
+
+                <a href="{% url 'update_password' %}" class="btn btn-danger">تغییر رمز عبور</a>
+
+                <br><br><br>
+            </div>
+        </center>
+    </div>
+</div>
+{% endblock %}
